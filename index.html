@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeShift Team Introduction</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Lato:wght@400;600&family=Source+Serif+Pro:wght@600;700&display=swap">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'bg': '#e9f9ff',
+            'text': '#000000',
+            'text-secondary': '#848383',
+            'accent': '#5bc8f3',
+            'header-bg': '#a9b8cd',
+            'white': '#ffffff',
+          },
+          fontFamily: {
+            'primary': ['"Source Serif Pro"', 'serif'],
+            'secondary': ['"Lato"', 'sans-serif'],
+            'ui': ['"Inter"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style id="sections-styles">
+  </style>
+</head>
+
+<body class="bg-bg font-secondary text-text overflow-x-hidden">
+
+<header id="section-header" class="bg-header-bg py-4 sticky top-0 z-[100]">
+  <div class="max-w-7xl mx-auto px-5"> <nav> <ul class="flex justify-center items-center gap-[52px]">
+        <li>
+          <a href="#section-hero" class="font-ui text-lg font-medium transition-colors duration-300 hover:font-bold hover:text-text">Home</a>
+        </li>
+        <li>
+          <a href="#section-about" class="font-ui text-lg font-medium transition-colors duration-300 hover:font-bold hover:text-text font-bold text-text">About us</a>
+        </li>
+        <li>
+          <a href="#section-contact" class="font-ui text-lg font-medium transition-colors duration-300 hover:font-bold hover:text-text">Contact</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section id="section-hero" class="relative flex items-center justify-center min-h-[759px] py-[100px] text-center text-white overflow-hidden">
+  
+  <div class="absolute inset-0 w-full h-full bg-[url('images/background.png')] bg-cover bg-center z-[-2]"></div>
+  
+  <div class="absolute inset-0 w-full h-full bg-black/40 z-[-1]"></div>
+  
+  <div class="max-w-7xl mx-auto px-5 z-10"> <div class="flex flex-col items-center gap-[35px]"> <h2 class="font-primary font-bold text-[28px] md:text-5xl">WELCOME TO OUR TEAM INTRODUCTION</h2>
+      <h1 class="font-primary font-bold text-[64px] md:text-8xl leading-none -mt-5">CodeShift</h1>
+      <p class="font-secondary font-semibold text-lg md:text-2xl leading-relaxed max-w-[753px]">We're CodeShift, a team of four developers exploring modern web technologies and creative solutions. Our goal is to craft innovative websites that stand out in both design and performance.</p>
+      <a href="#section-about" class="bg-accent text-text py-2.5 px-7 rounded-[10px] font-secondary font-semibold text-lg transition-colors duration-300 hover:bg-[#4ab8e6]">See More</a>
+    </div>
+  </div>
+</section>
+
+<section id="section-about" class="py-16 md:py-20">
+  <div class="max-w-7xl mx-auto px-5"> <div class="flex flex-col items-center gap-[15px] mb-16 text-center">
+      <h2 class="font-primary font-semibold text-4xl md:text-[45px] leading-tight">About us</h2>
+      <img src="images/underline.svg" alt="decorative underline" />
+    </div>
+    
+    <div class="flex justify-center flex-col items-center gap-[30px] md:flex-row md:flex-wrap xl:flex-nowrap xl:gap-5">
+      
+      <article class="relative flex-shrink-0 w-[315px] md:w-[300px] xl:w-[280px]">
+        <img class="w-full h-[320px] object-cover rounded-lg" src="images/pqminh.png" alt="Photo of Phan Quang Minh">
+        <div class="bg-[#d7f0fa] p-6 -mt-[46px] relative z-10 rounded-lg min-h-[274px] flex flex-col">
+          <h3 class="font-primary font-semibold text-[23px] mb-2">Phan Quang Minh</h3>
+          <p class="font-secondary text-[17px] text-text-secondary leading-[1.4] relative pl-2.5 flex-grow">
+            <img src="images/quote.svg" alt="quote icon" class="absolute -left-2.5 top-0"> UI/UX designer, passionate about crafting intuitive interfaces and exploring creative design solutions.”
+          </p>
+          <a href="#pqminh" class="self-start mt-5"> <img src="images/arrow.svg" alt="arrow icon">
+          </a>
+        </div>
+      </article>
+      
+      <article class="relative flex-shrink-0 w-[315px] md:w-[300px] xl:w-[280px]">
+        <img class="w-full h-[320px] object-cover rounded-lg" src="images/takhoa.png" alt="Photo of Trần Anh Khoa">
+        <div class="bg-[#d7f0fa] p-6 -mt-[46px] relative z-10 rounded-lg min-h-[274px] flex flex-col">
+          <h3 class="font-primary font-semibold text-[23px] mb-2">Trần Anh Khoa</h3>
+          <p class="font-secondary text-[17px] text-text-secondary leading-[1.4] relative pl-2.5 flex-grow">
+            <img src="images/quote.svg" alt="quote icon" class="absolute -left-2.5 top-0">
+            Aspiring front-end developer, loves experimenting with layouts and improving the user experience.”
+          </p>
+          <a href="#takhoa" class="self-start mt-5">
+            <img src="images/arrow.svg" alt="arrow icon">
+          </a>
+        </div>
+      </article>
+      
+      <article class="relative flex-shrink-0 w-[315px] md:w-[300px] xl:w-[280px]">
+        <img class="w-full h-[320px] object-cover rounded-lg" src="images/ngnghi.png" alt="Photo of Nguyễn Gia Nghi">
+        <div class="bg-[#d7f0fa] p-6 -mt-[46px] relative z-10 rounded-lg min-h-[274px] flex flex-col">
+          <h3 class="font-primary font-semibold text-[23px] mb-2">Nguyễn Gia Nghi</h3>
+          <p class="font-secondary text-[17px] text-text-secondary leading-[1.4] relative pl-2.5 flex-grow">
+            <img src="images/quote.svg" alt="quote icon" class="absolute -left-2.5 top-0">
+            Front-end developer with a focus on creating smooth user experiences and clean design.”
+          </p>
+          <a href="#ngnghi" class="self-start mt-5">
+            <img src="images/arrow.svg" alt="arrow icon">
+          </a>
+        </div>
+      </article>
+      
+      <article class="relative flex-shrink-0 w-[315px] md:w-[300px] xl:w-[280px]">
+        <img class="w-full h-[320px] object-cover rounded-lg" src="images/phuongnguyen.jpg" alt="Photo of Vi Phuong Nguyen">
+        <div class="bg-[#d7f0fa] p-6 -mt-[46px] relative z-10 rounded-lg min-h-[274px] flex flex-col">
+          <h3 class="font-primary font-semibold text-[23px] mb-2">Vi Phương Nguyên</h3>
+          <p class="font-secondary text-[17px] text-text-secondary leading-[1.4] relative pl-2.5 flex-grow">
+            <img src="images/quote.svg" alt="quote icon" class="absolute -left-2.5 top-0">
+            Backend Developer focused on building high performance, scalable systems and clean, reliable APIs.”
+          </p>
+          <a href="#pnguyen" class="self-start mt-5">
+            <img src="images/arrow.svg" alt="arrow icon">
+          </a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="section-members" class="py-16 md:py-20">
+  <div class="max-w-7xl mx-auto px-5"> <div class="flex flex-col items-center gap-[15px] mb-16 text-center"> <h2 class="font-primary font-semibold text-4xl md:text-[45px] leading-tight">Members Information</h2> <img src="images/underline.svg" alt="decorative underline" />
+    </div>
+    
+    <div class="flex flex-col gap-[120px]"> <article id="pqminh" class="flex flex-col lg:flex-row items-center gap-[60px] text-center lg:text-left">
+        <div class="flex-1 flex flex-col gap-[25px] items-center lg:items-start">
+          <h3 class="font-primary font-semibold text-4xl">Phan Quang Minh</h3>
+          <div class="w-[309px] h-[3px] bg-accent"></div> <p class="font-secondary text-xl leading-relaxed text-text-secondary max-w-[570px]">I'm a UI/UX designer with a passion for crafting thoughtful, aesthetic, and user-focused web designs. I love exploring new technologies and creative tools to bring fresh perspectives and innovative ideas into my work. I enjoy designing seamless digital experiences that blend beauty, clarity, and functionality to elevate user satisfaction.</p>
+        </div>
+        <div class="flex-1 relative min-h-[550px] flex items-center justify-center">
+          <img class="w-[520px] h-[512px] object-cover relative z-10 shadow-[0px_4px_12px_0px_rgba(0,0,0,0.18)] -rotate-[18.73deg]" src="images/pqminh.png" alt="Phan Quang Minh" style="clip-path: polygon(50% 0%, 95% 25%, 95% 75%, 50% 100%, 5% 75%, 5% 25%);">
+          <img class="absolute top-[-20px] left-0 z-0" src="images/shape1.svg" alt="decoration">
+          <img class="absolute top-[24px] left-[41px] z-0" src="images/shape2.svg" alt="decoration">
+          <img class="absolute top-[7px] right-[85px] z-0" src="images/shape3.svg" alt="decoration">
+          <img class="absolute bottom-[120px] right-[18px] z-0" src="images/shape4.svg" alt="decoration">
+        </div>
+      </article>
+      
+      <article id="takhoa" class="flex flex-col lg:flex-row-reverse items-center gap-[60px] text-center lg:text-left">
+        <div class="flex-1 flex flex-col gap-[25px] items-center text-center lg:items-end lg:text-right">
+          <h3 class="font-primary font-semibold text-4xl">Trần Anh Khoa</h3>
+          <div class="w-[309px] h-[3px] bg-accent"></div> <p class="font-secondary text-xl leading-relaxed text-text-secondary max-w-[570px]">I'm a web development student with a strong interest in building clean, functional, and responsive websites. My current focus is on mastering front-end technologies such as HTML, CSS, and JavaScript, while exploring how design and usability shape the user experience. I enjoy experimenting with layouts and visual styles to make interfaces both practical and appealing. I'm continually learning and refining my skills to meet modern web standards and design principles.</p>
+        </div>
+        <div class="flex-1 relative min-h-[550px] flex items-center justify-center">
+          <img class="w-[520px] h-[512px] object-cover relative z-10 shadow-[0px_4px_12px_0px_rgba(0,0,0,0.18)] -rotate-[18.73deg]" src="images/takhoa.png" alt="Trần Anh Khoa" style="clip-path: polygon(50% 0%, 95% 25%, 95% 75%, 50% 100%, 5% 75%, 5% 25%);">
+          <img class="absolute bottom-[-40px] left-0 z-0" src="images/shape1.svg" alt="decoration">
+          <img class="absolute top-[-35px] left-[21px] z-0" src="images/shape5.svg" alt="decoration">
+          <img class="absolute bottom-[130px] left-[-113px] z-0" src="images/shape3.svg" alt="decoration">
+          <img class="absolute bottom-[-10px] left-[-60px] z-0" src="images/shape4.svg" alt="decoration">
+        </div>
+      </article>
+      
+      <article id="ngnghi" class="flex flex-col lg:flex-row items-center gap-[60px] text-center lg:text-left">
+        <div class="flex-1 flex flex-col gap-[25px] items-center lg:items-start">
+          <h3 class="font-primary font-semibold text-4xl">Nguyễn Gia Nghi</h3>
+          <div class="w-[309px] h-[3px] bg-accent"></div>
+          <p class="font-secondary text-xl leading-relaxed text-text-secondary max-w-[570px]">I'm a front-end developer with a passion for crafting clean, responsive, and user-friendly web experiences. I love turning design ideas into interactive, functional interfaces that feel intuitive and engaging. I enjoy working with modern tools like React, Tailwind CSS, and JavaScript to bring projects to life, and I'm always looking for ways to improve performance and usability.</p>
+        </div>
+        <div class="flex-1 relative min-h-[550px] flex items-center justify-center">
+          <img class="w-[520px] h-[512px] object-cover relative z-10 shadow-[0px_4px_12px_0px_rgba(0,0,0,0.18)] -rotate-[18.73deg]" src="images/ngnghi.png" alt="Nguyễn Gia Nghi" style="clip-path: polygon(50% 0%, 95% 25%, 95% 75%, 50% 100%, 5% 75%, 5% 25%);">
+          <img class="absolute bottom-[-50px] left-0 z-0" src="images/shape1.svg" alt="decoration">
+          <img class="absolute top-[-43px] left-[42px] z-0" src="images/shape6.svg" alt="decoration">
+          <img class="absolute top-[-52px] right-[82px] z-0" src="images/shape3.svg" alt="decoration">
+          <img class="absolute bottom-[-50px] right-[29px] z-0" src="images/shape4.svg" alt="decoration">
+        </div>
+      </article>
+      
+      <article id="pnguyen" class="flex flex-col lg:flex-row items-center gap-[60px] text-center lg:text-left">
+        <div class="flex-1 flex flex-col gap-[25px] items-center lg:items-start">
+          <h3 class="font-primary font-semibold text-4xl">Vi Phương Nguyên</h3>
+          <div class="w-[309px] h-[3px] bg-accent"></div>
+          <p class="font-secondary text-xl leading-relaxed text-text-secondary max-w-[570px]">As a motivated Backend Developer, I am passionate about developing efficient and reliable server-side applications. I have practical experience leveraging Go (Golang) for its concurrency and performance, and Python for rapid prototyping and system integration. My focus is on writing clean, well-tested code, understanding API development principles, and applying best practices to database interaction. I am eager to learn from experienced developers, contribute to scalable system architecture, and grow my skills in building robust backend infrastructure.</p>
+        </div>
+        <div class="flex-1 relative min-h-[550px] flex items-center justify-center">
+          <img class="w-[520px] h-[512px] object-cover relative z-10 shadow-[0px_4px_12px_0px_rgba(0,0,0,0.18)] -rotate-[18.73deg]" src="images/phuongnguyen.jpg" alt="Vi Phương Nguyên" style="clip-path: polygon(50% 0%, 95% 25%, 95% 75%, 50% 100%, 5% 75%, 5% 25%);">
+          <img class="absolute bottom-[-50px] left-0 z-0" src="images/shape1.svg" alt="decoration">
+          <img class="absolute top-[-43px] left-[42px] z-0" src="images/shape6.svg" alt="decoration">
+          <img class="absolute top-[-52px] right-[82px] z-0" src="images/shape3.svg" alt="decoration">
+          <img class="absolute bottom-[-50px] right-[29px] z-0" src="images/shape4.svg" alt="decoration">
+        </div>
+      </article>
+      
+    </div>
+  </div>
+</section>
+
+<section id="section-contact" class="py-16 md:py-20">
+  <div class="max-w-7xl mx-auto px-5"> <div class="flex flex-col items-center gap-[15px] mb-16 text-center"> <h2 class="font-primary font-semibold text-4xl md:text-[45px] leading-tight">Contact us</h2> <img src="images/underline.svg" alt="decorative underline" />
+    </div>
+    
+    <div class="flex justify-center gap-[50px] flex-wrap ml-[100px]">
+      
+      <div class="flex flex-col items-center text-center gap-6 max-w-[334px]">
+        <img src="images/envelope.png" alt="Email icon" class="w-32 h-32"> <h3 class="font-primary font-semibold text-2xl -mt-3.5">Email</h3> <p class="font-secondary text-lg leading-relaxed -mt-3.5">takhoa23@clc.fitus.edu.vn<br>pqminh23@clc.fitus.edu.vn<br>ngnghi23@clc.fitus.edu.vn<br>vpnguyen23@clc.fitus.edu.vn</p>
+      </div>
+      
+      <div class="flex flex-col items-center text-center gap-6 max-w-[334px]">
+        <img src="images/facebook.png" alt="Facebook icon" class="w-32 h-32">
+        <h3 class="font-primary font-semibold text-2xl -mt-3.5">Facebook</h3>
+        <p class="font-secondary text-lg leading-relaxed -mt-3.5">https://www.facebook.com/khoa.tran.609003/<br>https://www.facebook.com/vi.phuong.nguyen.84685</p>
+      </div>
+      
+      <div class="flex flex-col items-center text-center gap-6 max-w-[334px]">
+        <img src="images/university.png" alt="University icon" class="w-32 h-32">
+        <h3 class="font-primary font-semibold text-2xl -mt-3.5">University info</h3>
+        <p class="font-secondary text-lg leading-relaxed -mt-3.5">University of Science<br>227 Nguyễn Văn Cừ, Phường 4, Quận 5, Thành phố Hồ Chí Minh</p>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<footer id="section-footer" class="py-[30px]">
+  <div class="h-[6px] bg-accent mb-10"></div> <div class="max-w-7xl mx-auto px-5"> <div class="flex justify-center sm:justify-between items-center flex-wrap gap-5 font-ui text-lg">
+      <p class="font-normal">© 2025 CodeShift - Web Development Course, HCMUS</p>
+      <a href="#" class="font-medium">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
